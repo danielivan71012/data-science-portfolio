@@ -1,0 +1,15 @@
+# Python 3.11
+pandas==2.2.3
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.9.2
+seaborn==0.13.2
+scikit-learn==1.5.2
+statsmodels==0.14.4
+lightgbm==4.5.0
+catboost==1.2.7
+plotly==5.24.1
+streamlit==1.39.0
+pyarrow==17.0.0
+notebook
+ipykernel

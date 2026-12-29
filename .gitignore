@@ -1,0 +1,12 @@
+# Entornos y cachés
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+catboost_info/
+.DS_Store
+Thumbs.db
+
+# Datos del curso: no se publican. Ver "Data" en el README.
+projects/*/data/
+.pytest_cache/
